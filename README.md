@@ -111,6 +111,7 @@
 | **TripoSR / InstantMesh / Rodin** | open 3D generation ([GitHub](https://github.com/VAST-AI/TripoSR)). | **Open Source** | **Free:** Open-source / Free to run locally. |
 | **Luphra** | prompt-to-matter: turns prompts/sketches into editable 3D and manufactured physical products ([luphra.com](https://www.luphra.com/)). | **Indie Tool** | **Freemium:** Free to try. |
 | **HairWow** | AI hairstyle try-on for previewing cuts, colors, beards | **$0** | **Freemium:** Free trial available; paid plans on site. |
+| **[FrameSprite](https://www.framesprite.com/)** | AI 2D game sprite sheet & animation generator from a single character image with RGB alpha-bleed chroma-key and Unity/Godot/Cocos export. | **Indie Tool** | **Freemium:** 30 free credits on signup; paid from $9.99 (500 credits + 30-day membership). |
 
 ## Audio, Music & Voice Tools 🎤🎵
 

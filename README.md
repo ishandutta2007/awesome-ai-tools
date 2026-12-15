@@ -184,6 +184,7 @@
 | **TinyTools** | Free browser-based utilities: AI background remover, AI cost calculator, SEO tools, and more. | **Open Source** | **100% Free:** No signup required. Open source. |
 | **IdeaHunter** | Demand-backed app and micro-SaaS idea research for solo founders | **Indie** | **Freemium:** Free research entry point; subscription plans available. |
 | **AdMapix** | AI-powered advertising intelligence for researching competitor ad creatives and market trends. | **Indie** | **Freemium:** Free tier available. |
+| **[Health Vietnam](https://github.com/healthvietnam/healthvietnam.com)** | Open 15-language evidence-based health directory (8 live web + 7 gateways), 5 `SKILL.md` clinical/nutrition skills, zero-auth Remote MCP (`https://healthvietnam.com/mcp`), and 41 free browser-private clinical calculators (informational, non-diagnostic). | **Open Source (CC BY 4.0)** | **100% Free:** Zero auth, no API key or signup. |
 
 
 ## Contributing 🤝

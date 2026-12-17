@@ -102,6 +102,7 @@
 | **Black Forest Labs (Flux)** | best open-source image model ([GitHub](https://github.com/black-forest-labs/flux)). | **$3.25B** (BFL) | **Free:** Open weights (Dev/Schnell). **API:** ~$0.05/img. |
 | **Leonardo.Ai** | great for game assets | **$1B+** (Canva) | **Free:** 150 daily tokens. **Apprentice:** $12/mo. |
 | **Pika 2.0** | High-quality video generation | **$900M** (Pika Labs) | **Free:** 80 monthly credits. **Standard:** $10/mo. |
+| **[SpokesX](https://www.spokesx.com)** | AI spokesperson and short-form product video marketing workspace with reusable virtual actors, pre-publish review workflows, and [11 free browser video calculators](https://www.spokesx.com/tools). | **Indie** | **Free Tools:** 11 no-login browser calculators. **Starter:** $49/mo ($35/mo annual). |
 | **Ideogram 2.0** | best text-in-image | **$500M+** (Ideogram) | **Free:** 10 slow credits/week. **Plus:** $20/mo ($15/mo annual). |
 | **Udio** | strong competitor to Suno | **$200M+** (Udio) | **Free:** 10 daily + 100 monthly credits. **Standard:** $10/mo. |
 | **Aurcue** | AI personal style assistant for styling from one photo. | **$10M+** (Est.) | **Free Trial** available. **Pro:** ~$10/mo. |

@@ -69,6 +69,7 @@
 | [DuckDuckGo AI](https://duckduckgo.com/aichat) | Private and anonymous AI chat. | **$1B+** (DuckDuckGo) | **Free:** Limited daily queries. **Plus:** $9.99/mo. |
 | [Jan.ai](https://jan.ai/) | Local, open-source AI desktop interface ([GitHub](https://github.com/janhq/jan)). | **Open Source** | **100% Free:** Runs locally on your hardware. |
 | [StudyArena](https://studyarena.com) | Compare anonymous AI answers to study questions, vote, then reveal the models. | Indie | **Free:** 3-model comparisons. **Supporter:** $20/mo for model choice and 6-model comparisons. |
+| [ChatSpan AI](https://www.chatspanai.com) | Desktop chat app for local and OpenAI-compatible models that summarizes older turns and keeps every original turn searchable (closed source; Windows, Linux beta). | Indie | **Free:** Free to download; bring your own model or API key. |
 
 ## Code Generation & AI Coding Tools 💻
 

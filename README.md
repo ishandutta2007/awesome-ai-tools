@@ -153,6 +153,7 @@
 | **RunPod** | GPU cloud and serverless. | **$120M+** (RunPod) | **Paid:** ~$0.40/hr (Community GPUs). |
 | **OpenRouter** | multi-model API router | **$50M+** (Est.) | **Free:** Daily request limits on `:free` models. **Paid:** Model cost + 5% fee. |
 | **CoderPlan** | unified LLM API gateway for Claude, OpenAI, and Gemini. | **$5M+** (Est.) | **Pay-as-you-go:** ~0.7x official API rates. |
+| **[SealedIn](https://sealedin.ai/)** | Private AI routing without registration, including uncensored and abliterated models. | Not disclosed | Free MCP discovery; prepaid, per-model inference pricing. |
 
 ## Best Open-Source LLMs 2026 🆓
 

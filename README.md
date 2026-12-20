@@ -153,6 +153,7 @@
 | **RunPod** | GPU cloud and serverless. | **$120M+** (RunPod) | **Paid:** ~$0.40/hr (Community GPUs). |
 | **OpenRouter** | multi-model API router | **$50M+** (Est.) | **Free:** Daily request limits on `:free` models. **Paid:** Model cost + 5% fee. |
 | **CoderPlan** | unified LLM API gateway for Claude, OpenAI, and Gemini. | **$5M+** (Est.) | **Pay-as-you-go:** ~0.7x official API rates. |
+| [**ai-panel**](https://github.com/ai-dashboad/ai-panel) | MIT-licensed self-hosted AI API gateway and token relay in Go (Kratos) and React, with OpenAI and Anthropic compatibility, upstream key-pool failover, RPM/TPM rate limits, and prepaid usage billing. | Open source | MIT |
 
 ## Best Open-Source LLMs 2026 🆓
 

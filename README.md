@@ -69,6 +69,7 @@
 | [DuckDuckGo AI](https://duckduckgo.com/aichat) | Private and anonymous AI chat. | **$1B+** (DuckDuckGo) | **Free:** Limited daily queries. **Plus:** $9.99/mo. |
 | [Jan.ai](https://jan.ai/) | Local, open-source AI desktop interface ([GitHub](https://github.com/janhq/jan)). | **Open Source** | **100% Free:** Runs locally on your hardware. |
 | [StudyArena](https://studyarena.com) | Compare anonymous AI answers to study questions, vote, then reveal the models. | Indie | **Free:** 3-model comparisons. **Supporter:** $20/mo for model choice and 6-model comparisons. |
+| [Seb AI](https://sebaioffical.lovable.app) | Free AI chat, no sign-up; free models S1 Mini/S1/S1 Pro/S2/Coder/S3, premium S4/S4.1; API with tools+reasoning; all models trained by Seb AI Inc. | Indie | Free (no sign-up) + Premium |
 
 ## Code Generation & AI Coding Tools 💻
 

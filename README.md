@@ -111,6 +111,7 @@
 | **TripoSR / InstantMesh / Rodin** | open 3D generation ([GitHub](https://github.com/VAST-AI/TripoSR)). | **Open Source** | **Free:** Open-source / Free to run locally. |
 | **Luphra** | prompt-to-matter: turns prompts/sketches into editable 3D and manufactured physical products ([luphra.com](https://www.luphra.com/)). | **Indie Tool** | **Freemium:** Free to try. |
 | **HairWow** | AI hairstyle try-on for previewing cuts, colors, beards | **$0** | **Freemium:** Free trial available; paid plans on site. |
+| **[LobbyClip](https://www.lobbyclip.com/)** | Turns two photos into short duo videos for friends, couples and pets. | **Indie Tool** | **Paid:** One-time videos from $4.99; eligible Google accounts get one lifetime 3-second trial during daily trial hours, capacity permitting. |
 
 ## Audio, Music & Voice Tools 🎤🎵
 

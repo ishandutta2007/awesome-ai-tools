@@ -89,6 +89,7 @@
 | **toprank** | open-source Claude Code plugin for SEO & Google Ads ([GitHub](https://github.com/nowork-studio/toprank)). | **Open Source** | **Free:** Open-source. |
 | **NotFair** | open-source Claude Code skills for SEO, GEO, Google Ads, and Meta Ads; connects to live data via Google Ads MCP, Meta Ads MCP, Google Search Console MCP, and Google Analytics (GA4) MCP ([GitHub](https://github.com/nowork-studio/NotFair)). | **Open Source** | **Free:** Open-source. |
 | **YYLO** | command-line orchestrator for coding agents with typed task, validation, merge, and release-readiness boundaries in a dedicated branch/worktree ([GitHub](https://github.com/yylo-dev/yylo)). | **Open Source** | **Free:** Open-source. Pay for your own LLM API (BYOK). |
+| **[DSH Explore](https://dshapp.ai/templates?lang=en)** | AI coding prompts with playable examples and checks for game mechanics and 3D interactions. | **Beacon AI Labs** | **Free:** Public templates and demos. |
 
 
 ## Image, Video & 3D Generation 🖼️🎥

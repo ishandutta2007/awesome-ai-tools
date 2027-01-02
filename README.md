@@ -107,6 +107,7 @@
 | **Aurcue** | AI personal style assistant for styling from one photo. | **$10M+** (Est.) | **Free Trial** available. **Pro:** ~$10/mo. |
 | **ClearCrowds** | AI photo cleanup editor for removing crowds and objects. | **$10M+** (Est.) | **Free Trial** available. **Pro:** ~$10/mo. |
 | **ImagineClip** | AI video generator for social clips and stylized scenes. | **$5M+** (Est.) | **Free Trial** available. **Pro:** ~$15/mo. |
+| **[GenPlenty](https://genplenty.com/)** | Generates images from text and animates a still with a motion prompt. | Not verified | **Paid:** Lite renews at $96/year. No recurring free tier. |
 | **[OrkasVideoStudio](https://github.com/Orkas-AI/Orkas-VideoStudio)** | Local-first TypeScript CLI and MCP toolkit for coding-agent video production from editable timelines. | **Open Source** | **Free:** MIT-licensed; install from source. |
 | **TripoSR / InstantMesh / Rodin** | open 3D generation ([GitHub](https://github.com/VAST-AI/TripoSR)). | **Open Source** | **Free:** Open-source / Free to run locally. |
 | **Luphra** | prompt-to-matter: turns prompts/sketches into editable 3D and manufactured physical products ([luphra.com](https://www.luphra.com/)). | **Indie Tool** | **Freemium:** Free to try. |
